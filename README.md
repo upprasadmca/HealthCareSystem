@@ -74,7 +74,8 @@ A retrieval-augmented generation (RAG) system for medical Q&A powered by hospita
 
 | Screenshot |
 |---|
-| ![Screenshot 1](images/image.png) |
+| ![Screenshot 1](images/image.png)   |
 | ![Screenshot 2](images/image-1.png) |
 | ![Screenshot 3](images/image-2.png) |
 | ![Screenshot 4](images/image-3.png) |
+| ![Screenshot 5](images/image-4.png)     |
